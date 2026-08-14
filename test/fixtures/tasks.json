@@ -1,0 +1,7 @@
+[
+  { "title": "Write README", "status": "done" },
+  { "title": "Set up project scaffolding", "status": "done" },
+  { "title": "Implement --status filter", "status": "doing" },
+  { "title": "Add data/tasks.json sample", "status": "todo" },
+  { "title": "Publish to npm", "status": "todo" }
+]
